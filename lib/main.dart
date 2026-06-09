@@ -306,7 +306,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 Icon(Icons.monetization_on,color: colorProvider._textColor,),
                 Center(
                   child: Text(
-                    "Total Price: \S${finalPrice.toStringAsFixed(2)}",
+                    "Total Price: \$${finalPrice.toStringAsFixed(2)}",
                     style: TextStyle(
                       fontSize: 20,
                       color: colorProvider._textColor,
